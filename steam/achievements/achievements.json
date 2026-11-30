@@ -1,0 +1,578 @@
+[
+  {
+    "id": "ACH_FIRST_BLOOD",
+    "name": "FIRST SCRATCH",
+    "desc": "Destroy your first enemy.",
+    "icon": "ACH_FIRST_BLOOD.png",
+    "icon_gray": "ACH_FIRST_BLOOD_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_1",
+    "name": "OUT OF THE LITTER BOX",
+    "desc": "Secure sector 1.",
+    "icon": "ACH_SECTOR_1.png",
+    "icon_gray": "ACH_SECTOR_1_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_10",
+    "name": "TEN LIVES",
+    "desc": "Secure sector 10.",
+    "icon": "ACH_SECTOR_10.png",
+    "icon_gray": "ACH_SECTOR_10_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_32",
+    "name": "THE ORIGINAL FRONT",
+    "desc": "Secure sector 32 and finish the legacy campaign.",
+    "icon": "ACH_SECTOR_32.png",
+    "icon_gray": "ACH_SECTOR_32_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_50",
+    "name": "ENCORE!",
+    "desc": "Secure sector 50 and finish the Encore frontier.",
+    "icon": "ACH_SECTOR_50.png",
+    "icon_gray": "ACH_SECTOR_50_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_64",
+    "name": "KENNEL CAPITAL FALLS",
+    "desc": "Secure sector 64 and finish Encore II.",
+    "icon": "ACH_SECTOR_64.png",
+    "icon_gray": "ACH_SECTOR_64_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_FIRST_BOSS",
+    "name": "TOP CAT",
+    "desc": "Defeat a sector boss.",
+    "icon": "ACH_FIRST_BOSS.png",
+    "icon_gray": "ACH_FIRST_BOSS_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_BOSS_10",
+    "name": "BOSS HUNTER",
+    "desc": "Defeat 10 sector bosses (lifetime).",
+    "icon": "ACH_BOSS_10.png",
+    "icon_gray": "ACH_BOSS_10_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_FIRST_MINIBOSS",
+    "name": "MIDDLE MANAGEMENT",
+    "desc": "Defeat an intermediate boss.",
+    "icon": "ACH_FIRST_MINIBOSS.png",
+    "icon_gray": "ACH_FIRST_MINIBOSS_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_ALL_MINIBOSSES",
+    "name": "HOUSEHOLD APPLIANCES",
+    "desc": "Defeat all 6 named Encore II minibosses.",
+    "icon": "ACH_ALL_MINIBOSSES.png",
+    "icon_gray": "ACH_ALL_MINIBOSSES_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_COMBO_10",
+    "name": "CHAIN REACTION",
+    "desc": "Reach a x10 combo.",
+    "icon": "ACH_COMBO_10.png",
+    "icon_gray": "ACH_COMBO_10_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_COMBO_25",
+    "name": "CAT-ASTROPHIC",
+    "desc": "Reach a x25 combo.",
+    "icon": "ACH_COMBO_25.png",
+    "icon_gray": "ACH_COMBO_25_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_KILLS_1K",
+    "name": "THOUSAND-YARD STARE",
+    "desc": "Destroy 1,000 enemies (lifetime).",
+    "icon": "ACH_KILLS_1K.png",
+    "icon_gray": "ACH_KILLS_1K_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_KILLS_10K",
+    "name": "APEX PREDATOR",
+    "desc": "Destroy 10,000 enemies (lifetime).",
+    "icon": "ACH_KILLS_10K.png",
+    "icon_gray": "ACH_KILLS_10K_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SCORE_1M",
+    "name": "MILLIONAIRE MOUSER",
+    "desc": "Score 1,000,000 points in one run.",
+    "icon": "ACH_SCORE_1M.png",
+    "icon_gray": "ACH_SCORE_1M_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SCORE_10M",
+    "name": "FAT CAT",
+    "desc": "Score 10,000,000 points in one run.",
+    "icon": "ACH_SCORE_10M.png",
+    "icon_gray": "ACH_SCORE_10M_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_NO_HIT_SECTOR",
+    "name": "UNTOUCHABLE",
+    "desc": "Secure a sector without taking a hit.",
+    "icon": "ACH_NO_HIT_SECTOR.png",
+    "icon_gray": "ACH_NO_HIT_SECTOR_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_FLAWLESS_BOSS",
+    "name": "NOT A SCRATCH",
+    "desc": "Defeat a sector boss without taking a hit during the fight.",
+    "icon": "ACH_FLAWLESS_BOSS.png",
+    "icon_gray": "ACH_FLAWLESS_BOSS_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_PERFECT_BONUS",
+    "name": "CATNIP CONNOISSEUR",
+    "desc": "Catch every treat in a Catnip Bonus Run.",
+    "icon": "ACH_PERFECT_BONUS.png",
+    "icon_gray": "ACH_PERFECT_BONUS_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_TREATS_500",
+    "name": "TREAT HOARDER",
+    "desc": "Catch 500 bonus-run treats (lifetime).",
+    "icon": "ACH_TREATS_500.png",
+    "icon_gray": "ACH_TREATS_500_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_POWER_W5",
+    "name": "SPREAD YOUR WHISKERS",
+    "desc": "Collect 5 wide-shot power-ups in one run.",
+    "icon": "ACH_POWER_W5.png",
+    "icon_gray": "ACH_POWER_W5_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_POWER_O5",
+    "name": "KITTEN SQUADRON",
+    "desc": "Collect 5 option power-ups in one run.",
+    "icon": "ACH_POWER_O5.png",
+    "icon_gray": "ACH_POWER_O5_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_POWER_H8",
+    "name": "HEAT-SEEKING PAWS",
+    "desc": "Max out homing missiles.",
+    "icon": "ACH_POWER_H8.png",
+    "icon_gray": "ACH_POWER_H8_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_POWER_S3",
+    "name": "NINE-LIVES INSURANCE",
+    "desc": "Collect 3 shields in one run.",
+    "icon": "ACH_POWER_S3.png",
+    "icon_gray": "ACH_POWER_S3_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_LASER",
+    "name": "RED DOT REFLEXES",
+    "desc": "Secure a sector with laser sweeps.",
+    "icon": "ACH_HAZARD_LASER.png",
+    "icon_gray": "ACH_HAZARD_LASER_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_METEOR",
+    "name": "SKY IS FALLING",
+    "desc": "Secure a sector with meteor showers.",
+    "icon": "ACH_HAZARD_METEOR.png",
+    "icon_gray": "ACH_HAZARD_METEOR_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_MINES",
+    "name": "HAIRBALL DISPOSAL",
+    "desc": "Secure a sector with hairball mines.",
+    "icon": "ACH_HAZARD_MINES.png",
+    "icon_gray": "ACH_HAZARD_MINES_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_SPRINKLER",
+    "name": "STAYING DRY",
+    "desc": "Secure a sector with sprinkler sweeps.",
+    "icon": "ACH_HAZARD_SPRINKLER.png",
+    "icon_gray": "ACH_HAZARD_SPRINKLER_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_VORTEX",
+    "name": "NOT TODAY, VACUUM",
+    "desc": "Secure a sector with a vacuum vortex.",
+    "icon": "ACH_HAZARD_VORTEX.png",
+    "icon_gray": "ACH_HAZARD_VORTEX_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_CUCUMBER",
+    "name": "COOL AS A CUCUMBER",
+    "desc": "Secure a sector with cucumber scares.",
+    "icon": "ACH_HAZARD_CUCUMBER.png",
+    "icon_gray": "ACH_HAZARD_CUCUMBER_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_GROUND_100",
+    "name": "GROUND CONTROL",
+    "desc": "Destroy 100 ground targets (lifetime).",
+    "icon": "ACH_GROUND_100.png",
+    "icon_gray": "ACH_GROUND_100_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_LEGION_ALL",
+    "name": "KNOW YOUR ENEMY",
+    "desc": "Destroy all 12 kinds of Encore II enemy craft.",
+    "icon": "ACH_LEGION_ALL.png",
+    "icon_gray": "ACH_LEGION_ALL_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_EXTEND",
+    "name": "EXTRA LIFE",
+    "desc": "Earn an extend.",
+    "icon": "ACH_EXTEND.png",
+    "icon_gray": "ACH_EXTEND_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_GAME_OVER",
+    "name": "CURIOSITY",
+    "desc": "See the game over screen.",
+    "icon": "ACH_GAME_OVER.png",
+    "icon_gray": "ACH_GAME_OVER_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_PAD_SECTOR",
+    "name": "CONTROLLER CAT",
+    "desc": "Secure a sector using a gamepad.",
+    "icon": "ACH_PAD_SECTOR.png",
+    "icon_gray": "ACH_PAD_SECTOR_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_65",
+    "name": "FOLLOW THE LEASH",
+    "desc": "Secure sector 65 and enter the Dog Star run.",
+    "icon": "ACH_SECTOR_65.png",
+    "icon_gray": "ACH_SECTOR_65_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_70",
+    "name": "HALFWAY TO SIRIUS",
+    "desc": "Secure sector 70.",
+    "icon": "ACH_SECTOR_70.png",
+    "icon_gray": "ACH_SECTOR_70_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_78",
+    "name": "THE DOG STAR",
+    "desc": "Secure sector 78 and finish Encore III.",
+    "icon": "ACH_SECTOR_78.png",
+    "icon_gray": "ACH_SECTOR_78_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E3_LEGION",
+    "name": "WHO LET THEM OUT",
+    "desc": "Destroy all 10 kinds of Encore III enemy craft.",
+    "icon": "ACH_E3_LEGION.png",
+    "icon_gray": "ACH_E3_LEGION_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E3_BOSSES",
+    "name": "BEST IN SHOW",
+    "desc": "Defeat all 5 named Encore III bosses.",
+    "icon": "ACH_E3_BOSSES.png",
+    "icon_gray": "ACH_E3_BOSSES_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SIRIUS",
+    "name": "SIRIUSLY",
+    "desc": "Defeat Sirius, the Dog Star.",
+    "icon": "ACH_SIRIUS.png",
+    "icon_gray": "ACH_SIRIUS_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_ACE_NAMED",
+    "name": "NAME, RANK AND KIBBLE",
+    "desc": "Destroy a named Dog Star ace.",
+    "icon": "ACH_ACE_NAMED.png",
+    "icon_gray": "ACH_ACE_NAMED_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_BALLS_10",
+    "name": "GOOD CATCH",
+    "desc": "Shoot down 10 fetch balls (lifetime).",
+    "icon": "ACH_BALLS_10.png",
+    "icon_gray": "ACH_BALLS_10_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_FETCH",
+    "name": "NOT PLAYING FETCH",
+    "desc": "Secure a sector with fetch ball ricochets.",
+    "icon": "ACH_HAZARD_FETCH.png",
+    "icon_gray": "ACH_HAZARD_FETCH_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_BARK",
+    "name": "ALL BARK",
+    "desc": "Secure a sector with bark rings.",
+    "icon": "ACH_HAZARD_BARK.png",
+    "icon_gray": "ACH_HAZARD_BARK_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_FLARE",
+    "name": "SUNSCREEN",
+    "desc": "Secure a sector with Dog Star flares.",
+    "icon": "ACH_HAZARD_FLARE.png",
+    "icon_gray": "ACH_HAZARD_FLARE_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_NO_HIT_E3",
+    "name": "TEFLON TABBY",
+    "desc": "Secure an Encore III sector without taking a hit.",
+    "icon": "ACH_NO_HIT_E3.png",
+    "icon_gray": "ACH_NO_HIT_E3_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_79",
+    "name": "HOWL AT THE MOON",
+    "desc": "Secure sector 79 and enter the Wolf Moon run.",
+    "icon": "ACH_SECTOR_79.png",
+    "icon_gray": "ACH_SECTOR_79_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_85",
+    "name": "WOLFSBANE",
+    "desc": "Secure sector 85.",
+    "icon": "ACH_SECTOR_85.png",
+    "icon_gray": "ACH_SECTOR_85_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_92",
+    "name": "THE WOLF MOON",
+    "desc": "Secure sector 92 and finish Encore IV.",
+    "icon": "ACH_SECTOR_92.png",
+    "icon_gray": "ACH_SECTOR_92_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E4_LEGION",
+    "name": "PACK MENTALITY",
+    "desc": "Destroy all 10 kinds of Encore IV enemy craft.",
+    "icon": "ACH_E4_LEGION.png",
+    "icon_gray": "ACH_E4_LEGION_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E4_BOSSES",
+    "name": "LEADER OF THE PACK",
+    "desc": "Defeat all 5 named Encore IV bosses.",
+    "icon": "ACH_E4_BOSSES.png",
+    "icon_gray": "ACH_E4_BOSSES_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_FENRIR",
+    "name": "UNCHAINED NO MORE",
+    "desc": "Defeat Fenrir, the Wolf Moon.",
+    "icon": "ACH_FENRIR.png",
+    "icon_gray": "ACH_FENRIR_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_WOLF_NAMED",
+    "name": "KNOWN BY NAME",
+    "desc": "Destroy a named pack wolf.",
+    "icon": "ACH_WOLF_NAMED.png",
+    "icon_gray": "ACH_WOLF_NAMED_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_WOLVES_50",
+    "name": "CRY WOLF",
+    "desc": "Destroy 50 pack-formation wolves (lifetime).",
+    "icon": "ACH_WOLVES_50.png",
+    "icon_gray": "ACH_WOLVES_50_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_HOWL",
+    "name": "EARMUFFS",
+    "desc": "Secure a sector with howl waves.",
+    "icon": "ACH_HAZARD_HOWL.png",
+    "icon_gray": "ACH_HAZARD_HOWL_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_ECLIPSE",
+    "name": "NIGHT VISION",
+    "desc": "Secure a sector with a lunar eclipse.",
+    "icon": "ACH_HAZARD_ECLIPSE.png",
+    "icon_gray": "ACH_HAZARD_ECLIPSE_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_CHARGE",
+    "name": "STAMPEDE DODGER",
+    "desc": "Secure a sector with pack charges.",
+    "icon": "ACH_HAZARD_CHARGE.png",
+    "icon_gray": "ACH_HAZARD_CHARGE_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_NO_HIT_E4",
+    "name": "SILVER BULLET",
+    "desc": "Secure an Encore IV sector without taking a hit.",
+    "icon": "ACH_NO_HIT_E4.png",
+    "icon_gray": "ACH_NO_HIT_E4_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_93",
+    "name": "PAST THE EVENT HORIZON",
+    "desc": "Secure sector 93 and fall into the Pound Singularity run.",
+    "icon": "ACH_SECTOR_93.png",
+    "icon_gray": "ACH_SECTOR_93_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_99",
+    "name": "DARK POUND",
+    "desc": "Secure sector 99.",
+    "icon": "ACH_SECTOR_99.png",
+    "icon_gray": "ACH_SECTOR_99_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SECTOR_106",
+    "name": "THE POUND SINGULARITY",
+    "desc": "Secure sector 106 and finish Encore V.",
+    "icon": "ACH_SECTOR_106.png",
+    "icon_gray": "ACH_SECTOR_106_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E5_LEGION",
+    "name": "STRAYS OF THE VOID",
+    "desc": "Destroy all 10 kinds of Encore V enemy craft.",
+    "icon": "ACH_E5_LEGION.png",
+    "icon_gray": "ACH_E5_LEGION_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_E5_BOSSES",
+    "name": "POUND BREAKER",
+    "desc": "Defeat all 5 named Encore V bosses.",
+    "icon": "ACH_E5_BOSSES.png",
+    "icon_gray": "ACH_E5_BOSSES_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SINGULARITY",
+    "name": "NAKED SINGULARITY",
+    "desc": "Defeat the Pound Singularity.",
+    "icon": "ACH_SINGULARITY.png",
+    "icon_gray": "ACH_SINGULARITY_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_SPIRAL_50",
+    "name": "DEATH SPIRAL",
+    "desc": "Destroy 50 infall-spiral strays (lifetime).",
+    "icon": "ACH_SPIRAL_50.png",
+    "icon_gray": "ACH_SPIRAL_50_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_WELL",
+    "name": "ESCAPE VELOCITY",
+    "desc": "Secure a sector with gravity wells.",
+    "icon": "ACH_HAZARD_WELL.png",
+    "icon_gray": "ACH_HAZARD_WELL_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_HORIZON",
+    "name": "MIND THE GAP",
+    "desc": "Secure a sector with event horizons.",
+    "icon": "ACH_HAZARD_HORIZON.png",
+    "icon_gray": "ACH_HAZARD_HORIZON_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_HAZARD_SPAGHETTI",
+    "name": "AL DENTE",
+    "desc": "Secure a sector with spaghetti streams.",
+    "icon": "ACH_HAZARD_SPAGHETTI.png",
+    "icon_gray": "ACH_HAZARD_SPAGHETTI_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_NO_HIT_E5",
+    "name": "HAWKING RADIATION",
+    "desc": "Secure an Encore V sector without taking a hit.",
+    "icon": "ACH_NO_HIT_E5.png",
+    "icon_gray": "ACH_NO_HIT_E5_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_DEBRIS_25",
+    "name": "NOODLE SNIPER",
+    "desc": "Shoot 25 pieces of spaghetti debris (lifetime).",
+    "icon": "ACH_DEBRIS_25.png",
+    "icon_gray": "ACH_DEBRIS_25_gray.png",
+    "hidden": false
+  },
+  {
+    "id": "ACH_META",
+    "name": "GETTING EVEN CATTIER",
+    "desc": "Unlock every other achievement.",
+    "icon": "ACH_META.png",
+    "icon_gray": "ACH_META_gray.png",
+    "hidden": true
+  }
+]

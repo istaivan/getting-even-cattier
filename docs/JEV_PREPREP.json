@@ -1,0 +1,34 @@
+{
+ "game": "Rosebud Cat Blaster II 2025-11-02",
+ "at": "2026-09-19 18:47",
+ "model": "claude-sonnet-5",
+ "cap_usd": 5.0,
+ "slices": [
+  {
+   "id": "decide:CattierFronts.pickAirTier",
+   "kind": "decide",
+   "file": "live/CattierFronts.js",
+   "fn": "pickAirTier",
+   "line": 40,
+   "excerpt": "\n  function pickAirTier(wave) {\n    const w = wave >>> 0;\n    const roll = Math.random();\n    if (w >= 12 && roll < 0.10) return 'ace';\n    if (w >= 7 && roll < 0.18) return 'elite';\n    if (w >= 3 && roll < 0.38) return 'mid';\n    return 'low';\n  }",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 421,
+   "max_tokens": 400,
+   "worst_usd": 0.012105,
+   "score": 5.55,
+   "notes": [
+    "3 branches",
+    "0 listed options",
+    "1 rolls"
+   ]
+  }
+ ],
+ "roadmap_hits": [],
+ "learnings": [
+  "1 candidate places across 4 files: decide 1",
+  "1 decisions are ROLLED (rng inside) \u2014 the cheapest, safest slices: Jev replaces a coin, the coin stays as the fallback. First candidates: decide:CattierFronts.pickAirTier",
+  "worst case per question at claude-sonnet-5: $0.0121\u2013$0.0121; a $5 sweep buys 413+ questions of the dearest shape"
+ ]
+}

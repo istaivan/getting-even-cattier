@@ -1,0 +1,41 @@
+"In Game Actions"
+{
+	"actions"
+	{
+		"GameControls"
+		{
+			"title"					"#Set_Game"
+			"StickPadGyro"
+			{
+				"Move"
+				{
+					"title"			"#Action_Move"
+					"input_mode"	"joystick_move"
+				}
+			}
+			"Button"
+			{
+				"Fire"		{ "title" "#Action_Fire" }
+				"Missile"	{ "title" "#Action_Missile" }
+				"Confirm"	{ "title" "#Action_Confirm" }
+				"Pause"		{ "title" "#Action_Pause" }
+				"FxLevel"	{ "title" "#Action_FxLevel" }
+				"Ambience"	{ "title" "#Action_Ambience" }
+			}
+		}
+	}
+	"localization"
+	{
+		"english"
+		{
+			"Set_Game"			"Flight"
+			"Action_Move"		"Fly"
+			"Action_Fire"		"Fire (A / X)"
+			"Action_Missile"	"Homing missile (B)"
+			"Action_Confirm"	"Confirm / Start (A)"
+			"Action_Pause"		"Pause menu (Start)"
+			"Action_FxLevel"	"Cycle FX level (LB)"
+			"Action_Ambience"	"Cycle ambience (RB)"
+		}
+	}
+}

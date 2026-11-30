@@ -1,0 +1,55 @@
+{
+  "name": "getting-even-cattier",
+  "version": "4.32.0",
+  "description": "Getting Even Cattier! (Cat Blaster II) - the sequel to It's Time To Get Catty! A vertical cat-pilot shooter across 106 sectors.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "probe": "node tools/probe_wrap.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "offline": "python tools/vendor_offline.py --check",
+    "lines": "python tools/linecount.py",
+    "zip": "python tools/package_zips.py",
+    "release": "python tools/release.py",
+    "dist": "electron-builder --win portable dir",
+    "dist:steam": "electron-builder --win dir",
+    "valve": "python tools/valve_check.py"
+  },
+  "build": {
+    "appId": "com.stoothoff.gettingevencattier",
+    "productName": "Getting Even Cattier!",
+    "executableName": "GettingEvenCattier",
+    "copyright": "Copyright Â© 2026 Douglas P. Stoothoff",
+    "files": [
+      "desktop/**",
+      "live/**"
+    ],
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "win": {
+      "target": [
+        "portable",
+        "dir"
+      ],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "GettingEvenCattier-v${version}-win64.exe"
+    },
+    "asarUnpack": [
+      "**/*.mp3",
+      "**/*.ogg",
+      "**/*.wav",
+      "**/*.flac"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

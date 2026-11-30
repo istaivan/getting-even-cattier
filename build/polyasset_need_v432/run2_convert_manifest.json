@@ -1,0 +1,1545 @@
+{
+  "version": 1,
+  "project": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432",
+  "entries": [
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_automata_103.png",
+      "source_sha": "18099b76be1343902a3617a2a75cf3346bc736b47fbaed41579e08ee1d9f9cdf",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_103.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_103.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_103.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_103.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 4871,
+      "doi_bytes": 9624,
+      "tld_bytes": 66064,
+      "qoi_bytes": 8600,
+      "png_bytes": 4871,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_automata_55.png",
+      "source_sha": "b43dd780d3e26c237cf3a8cfd8e1a80573ea0c853ba60d8ed8a47079900c10fc",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_55.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_55.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_55.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_55.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 4934,
+      "doi_bytes": 9546,
+      "tld_bytes": 66064,
+      "qoi_bytes": 8523,
+      "png_bytes": 4934,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_automata_64.png",
+      "source_sha": "80f5d897c9ed162c901d1521f582f714e09fd5f6cc635145e15fc27eb371797a",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_64.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_64.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_64.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_64.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 4984,
+      "doi_bytes": 9549,
+      "tld_bytes": 66064,
+      "qoi_bytes": 8527,
+      "png_bytes": 4984,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_automata_82.png",
+      "source_sha": "1708818895e887748d9d9f443ae44597998344880adc3082549b9b4ce6222f3f",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_82.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_82.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_82.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_automata_82.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 5056,
+      "doi_bytes": 9897,
+      "tld_bytes": 66064,
+      "qoi_bytes": 8874,
+      "png_bytes": 5056,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_clifford_62.png",
+      "source_sha": "29fb3bd4609aed5f2a282d8fd65897f5df3bdce7825a0dadb445ee2d426188da",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_62.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_62.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_62.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_62.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 16086,
+      "doi_bytes": 17007,
+      "tld_bytes": 77872,
+      "qoi_bytes": 25603,
+      "png_bytes": 16086,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 77872,
+        "ratio": 0.76046875,
+        "unique_tiles": 301
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_clifford_85.png",
+      "source_sha": "a0f7d94188bd0491dec81d4686fe75f513090de1dd6525638a7df12dd896103a",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_85.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_85.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_85.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_85.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 17069,
+      "doi_bytes": 18199,
+      "tld_bytes": 83248,
+      "qoi_bytes": 17483,
+      "png_bytes": 17069,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 83248,
+        "ratio": 0.81296875,
+        "unique_tiles": 322
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_clifford_98.png",
+      "source_sha": "64d1a53f840ad8ad7e544b65b952baf4430ec131cf4b2a99a5406987dba3ad97",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_98.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_98.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_98.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_clifford_98.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 16195,
+      "doi_bytes": 15638,
+      "tld_bytes": 69168,
+      "qoi_bytes": 15096,
+      "png_bytes": 16195,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 69168,
+        "ratio": 0.67546875,
+        "unique_tiles": 267
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_crt_71.png",
+      "source_sha": "07ecfeeafc503c34da415fa353bd5850490ed51b1c2bb282f8fd11db17ab5c76",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_71.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_71.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_71.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_71.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 18372,
+      "doi_bytes": 30231,
+      "tld_bytes": 77416,
+      "qoi_bytes": 30229,
+      "png_bytes": 18372,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77416,
+        "ratio": 1.0080208333333334,
+        "unique_tiles": 300
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_crt_86.png",
+      "source_sha": "61044e29fb2461ed79dcc156e3554d7c01fafc01554171a557276f724ddd85ee",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_86.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_86.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_86.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crt_86.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 18667,
+      "doi_bytes": 30744,
+      "tld_bytes": 77416,
+      "qoi_bytes": 30742,
+      "png_bytes": 18667,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77416,
+        "ratio": 1.0080208333333334,
+        "unique_tiles": 300
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_crust_78.png",
+      "source_sha": "935b33d4cfe0dac0740f533b7398e7e2aad51032f3ae84b16b743898fa06c54d",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_78.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_78.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_78.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_78.png",
+      "w": 40,
+      "h": 22,
+      "src_bytes": 563,
+      "doi_bytes": 1491,
+      "tld_bytes": 3886,
+      "qoi_bytes": 494,
+      "png_bytes": 563,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3520,
+        "tld_bytes": 3886,
+        "ratio": 1.1039772727272728,
+        "unique_tiles": 15
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_crust_80.png",
+      "source_sha": "3565421d4563c63bc190b05592b81cbbe44b2776f43a38cc289e41c8d1e7cf43",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_80.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_80.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_80.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_crust_80.png",
+      "w": 40,
+      "h": 22,
+      "src_bytes": 592,
+      "doi_bytes": 1496,
+      "tld_bytes": 3886,
+      "qoi_bytes": 481,
+      "png_bytes": 592,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 3520,
+        "tld_bytes": 3886,
+        "ratio": 1.1039772727272728,
+        "unique_tiles": 15
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_dither_101.png",
+      "source_sha": "9601d2e3735c630107f02919eda555baae833c62818e179ece115904d9891807",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_101.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_101.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_101.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_101.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1372,
+      "doi_bytes": 10183,
+      "tld_bytes": 19216,
+      "qoi_bytes": 9161,
+      "png_bytes": 1372,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 19216,
+        "ratio": 0.293212890625,
+        "unique_tiles": 73
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_dither_91.png",
+      "source_sha": "bb051edad1efeca9bf6081db4f8b09c3bf8c8a814eaa28cf06cd95c2d54b8c19",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_91.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_91.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_91.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_dither_91.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1251,
+      "doi_bytes": 10034,
+      "tld_bytes": 19728,
+      "qoi_bytes": 9012,
+      "png_bytes": 1251,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 19728,
+        "ratio": 0.301025390625,
+        "unique_tiles": 75
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_harmonic_59.png",
+      "source_sha": "3344d8bca21ac4d364e292e7ef75208b5e9e416b1c907312df9d25b3b8a4e281",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_59.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_59.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_59.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_59.png",
+      "w": 128,
+      "h": 96,
+      "src_bytes": 4761,
+      "doi_bytes": 7566,
+      "tld_bytes": 41872,
+      "qoi_bytes": 8186,
+      "png_bytes": 4761,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 49152,
+        "tld_bytes": 41872,
+        "ratio": 0.8518880208333334,
+        "unique_tiles": 162
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_harmonic_87.png",
+      "source_sha": "e92036dd1b6393e03e5f3e422858214115f633518808bf58993b61611abceb3d",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_87.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_87.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_87.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_87.png",
+      "w": 128,
+      "h": 96,
+      "src_bytes": 5026,
+      "doi_bytes": 10585,
+      "tld_bytes": 49552,
+      "qoi_bytes": 9908,
+      "png_bytes": 5026,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 49152,
+        "tld_bytes": 49552,
+        "ratio": 1.0081380208333333,
+        "unique_tiles": 192
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_harmonic_97.png",
+      "source_sha": "dbef7fc2630e755c8d0f88641c5e8cd743916f3e5f6706736cb76ba777874836",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_97.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_97.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_97.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_harmonic_97.png",
+      "w": 128,
+      "h": 96,
+      "src_bytes": 4173,
+      "doi_bytes": 9778,
+      "tld_bytes": 49552,
+      "qoi_bytes": 8861,
+      "png_bytes": 4173,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 49152,
+        "tld_bytes": 49552,
+        "ratio": 1.0081380208333333,
+        "unique_tiles": 192
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_julia_106.png",
+      "source_sha": "759668c8d926be9d50c092323cdd755283819b52d1b8f34f34495bbfd8768162",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_106.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_106.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_106.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_106.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 5214,
+      "doi_bytes": 6560,
+      "tld_bytes": 62256,
+      "qoi_bytes": 5658,
+      "png_bytes": 5214,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 62256,
+        "ratio": 0.60796875,
+        "unique_tiles": 240
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_julia_66.png",
+      "source_sha": "250ae5c63f5a774446e9ac64a099811b6e8213e956117ba2445daeb231b6e0fb",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_66.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_66.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_66.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_66.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 7286,
+      "doi_bytes": 8560,
+      "tld_bytes": 68912,
+      "qoi_bytes": 8065,
+      "png_bytes": 7286,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 68912,
+        "ratio": 0.67296875,
+        "unique_tiles": 266
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_julia_79.png",
+      "source_sha": "d3d08e1c1fde9084d7b8df297b99d300de968267c8d673848405cdcd63e3cbb8",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_79.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_79.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_79.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_79.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 5065,
+      "doi_bytes": 4838,
+      "tld_bytes": 57136,
+      "qoi_bytes": 3959,
+      "png_bytes": 5065,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 57136,
+        "ratio": 0.55796875,
+        "unique_tiles": 220
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_julia_94.png",
+      "source_sha": "d56d613c39b48de450a787f10d6553afe41014bbbf0aee7843f44058d9e73591",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_94.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_94.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_94.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_julia_94.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 4112,
+      "doi_bytes": 5592,
+      "tld_bytes": 56112,
+      "qoi_bytes": 4632,
+      "png_bytes": 4112,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 56112,
+        "ratio": 0.54796875,
+        "unique_tiles": 216
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_ledger_68.png",
+      "source_sha": "b211a48142f04c470f4282dc5a8dd3d315ddd05537660b195a6aef1a5df09051",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_68.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_68.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_68.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_68.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 3226,
+      "doi_bytes": 13691,
+      "tld_bytes": 2064,
+      "qoi_bytes": 12677,
+      "png_bytes": 3226,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 2064,
+        "ratio": 0.031494140625,
+        "unique_tiles": 6
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "better",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_ledger_89.png",
+      "source_sha": "6ab79563623ef64ca1ce0c38902fac4be7a6ecefb27682afcf6fb85b0aa13ab7",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_89.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_89.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_89.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ledger_89.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 2420,
+      "doi_bytes": 14104,
+      "tld_bytes": 1552,
+      "qoi_bytes": 13087,
+      "png_bytes": 2420,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 1552,
+        "ratio": 0.023681640625,
+        "unique_tiles": 4
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "better",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_logistic_104.png",
+      "source_sha": "bfc4d28c7f45761641fb00c9b34310465b6a5e723867c76b8bd60a6e6ce4a278",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_104.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_104.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_104.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_104.png",
+      "w": 180,
+      "h": 120,
+      "src_bytes": 2372,
+      "doi_bytes": 4353,
+      "tld_bytes": 31938,
+      "qoi_bytes": 3330,
+      "png_bytes": 2372,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 86400,
+        "tld_bytes": 31938,
+        "ratio": 0.3696527777777778,
+        "unique_tiles": 122
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_logistic_74.png",
+      "source_sha": "078ab55bdbaaaaa67f61ef64f5eb852093780aa804b418b83f214fde8d4f0417",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_74.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_74.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_74.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_logistic_74.png",
+      "w": 180,
+      "h": 120,
+      "src_bytes": 2376,
+      "doi_bytes": 4332,
+      "tld_bytes": 32194,
+      "qoi_bytes": 3309,
+      "png_bytes": 2376,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 86400,
+        "tld_bytes": 32194,
+        "ratio": 0.3726157407407407,
+        "unique_tiles": 123
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_phyllotaxis_100.png",
+      "source_sha": "e3b641647b08e40fad017b098ec9b325fed255c2b92dc2e0e2e8de071bc4e02d",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_100.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_100.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_100.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_100.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 2633,
+      "doi_bytes": 2879,
+      "tld_bytes": 28464,
+      "qoi_bytes": 1942,
+      "png_bytes": 2633,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 28464,
+        "ratio": 0.27796875,
+        "unique_tiles": 108
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_phyllotaxis_51.png",
+      "source_sha": "3c26f3d8eb135430b11d0c304c2e71bdb6274b7bdd00bcf83c62c61951b48aab",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_51.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_51.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_51.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_51.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 2693,
+      "doi_bytes": 2897,
+      "tld_bytes": 28720,
+      "qoi_bytes": 1951,
+      "png_bytes": 2693,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 28720,
+        "ratio": 0.28046875,
+        "unique_tiles": 109
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_phyllotaxis_67.png",
+      "source_sha": "95fd5ee8a66699ab8a42fea638a8d7dcc2380279daade8342c14c08764ffa9c0",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_67.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_67.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_67.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_phyllotaxis_67.png",
+      "w": 160,
+      "h": 160,
+      "src_bytes": 2607,
+      "doi_bytes": 2909,
+      "tld_bytes": 27696,
+      "qoi_bytes": 1963,
+      "png_bytes": 2607,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 102400,
+        "tld_bytes": 27696,
+        "ratio": 0.27046875,
+        "unique_tiles": 105
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_plasma_57.png",
+      "source_sha": "b0d0dfe3caaaa427ff7a8652977796e8243e0eb4afa03129d2fa7ac4f3d4c759",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_57.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_57.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_57.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_57.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 25120,
+      "doi_bytes": 45295,
+      "tld_bytes": 66064,
+      "qoi_bytes": 45293,
+      "png_bytes": 25120,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_plasma_63.png",
+      "source_sha": "f8b51237bc6ea9cbc480db0af5fc70abf62d9bba3e2aa537d3c2803e83a3348c",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_63.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_63.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_63.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_63.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 23793,
+      "doi_bytes": 45173,
+      "tld_bytes": 66064,
+      "qoi_bytes": 45171,
+      "png_bytes": 23793,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_plasma_70.png",
+      "source_sha": "d755e3f5fb036133fdad06ad86d34f051e41148500000c6fca72e556a823f306",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_70.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_70.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_70.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_70.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 22959,
+      "doi_bytes": 44626,
+      "tld_bytes": 66064,
+      "qoi_bytes": 44624,
+      "png_bytes": 22959,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_plasma_81.png",
+      "source_sha": "019dd9bf019063e19bc65976bddb54e9338d5d7934438a6d70121f36c4aaf2d5",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_81.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_81.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_81.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_81.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 24224,
+      "doi_bytes": 43668,
+      "tld_bytes": 66064,
+      "qoi_bytes": 43666,
+      "png_bytes": 24224,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_plasma_96.png",
+      "source_sha": "399c28195602532d331fc8ff5f8812cf0b8ed07afa2d70f9791f3f98f851c779",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_96.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_96.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_96.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_plasma_96.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 24411,
+      "doi_bytes": 43124,
+      "tld_bytes": 66064,
+      "qoi_bytes": 43122,
+      "png_bytes": 24411,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_punchcard_77.png",
+      "source_sha": "eb35f2bd7c1ecda80f4ee586894aef71829aeda40b3d6985cee8a1892dfdb858",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_punchcard_77.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_punchcard_77.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_punchcard_77.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_punchcard_77.png",
+      "w": 192,
+      "h": 64,
+      "src_bytes": 466,
+      "doi_bytes": 2341,
+      "tld_bytes": 15760,
+      "qoi_bytes": 1323,
+      "png_bytes": 466,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 49152,
+        "tld_bytes": 15760,
+        "ratio": 0.3206380208333333,
+        "unique_tiles": 60
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_quat_105.png",
+      "source_sha": "c8f9468adf2608867786dfcabe4e377aeb469946f79cb5067b1501dc82c36606",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_105.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_105.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_105.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_105.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 5069,
+      "doi_bytes": 5923,
+      "tld_bytes": 52752,
+      "qoi_bytes": 4939,
+      "png_bytes": 5069,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 52752,
+        "ratio": 0.804931640625,
+        "unique_tiles": 204
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_quat_69.png",
+      "source_sha": "1c348a7dfcb39f0c85b3b93c9108c8ae2e15d09f1ae43e677eb239f34fdfa4e7",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_69.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_69.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_69.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_69.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 5025,
+      "doi_bytes": 5987,
+      "tld_bytes": 51984,
+      "qoi_bytes": 5001,
+      "png_bytes": 5025,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 51984,
+        "ratio": 0.793212890625,
+        "unique_tiles": 201
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_quat_92.png",
+      "source_sha": "4101dda907154cde9fa17cc9243a558af942fa86cc2239b5326a754522d29e03",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_92.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_92.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_92.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_quat_92.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 5090,
+      "doi_bytes": 5967,
+      "tld_bytes": 51728,
+      "qoi_bytes": 4983,
+      "png_bytes": 5090,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 51728,
+        "ratio": 0.789306640625,
+        "unique_tiles": 200
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_rune_76.png",
+      "source_sha": "d5389bb6a54cb8cfc982845b4d839b800efcc436847576bf721490ef0a694ae0",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_rune_76.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_rune_76.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_rune_76.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_rune_76.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1302,
+      "doi_bytes": 7934,
+      "tld_bytes": 8720,
+      "qoi_bytes": 6914,
+      "png_bytes": 1302,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 8720,
+        "ratio": 0.133056640625,
+        "unique_tiles": 32
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_silk_53.png",
+      "source_sha": "c7dfb99ddd8bdc6a84483cc262cce68d0cacc2b393a0822eea3eb433f390c790",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_53.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_53.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_53.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_53.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 29553,
+      "doi_bytes": 42250,
+      "tld_bytes": 66064,
+      "qoi_bytes": 54306,
+      "png_bytes": 29553,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_silk_73.png",
+      "source_sha": "52723b043f14084e0001c6d370a4be1c5a1c988beaff492ced6d6bab6dd0f931",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_73.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_73.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_73.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_73.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 29485,
+      "doi_bytes": 42416,
+      "tld_bytes": 66064,
+      "qoi_bytes": 54035,
+      "png_bytes": 29485,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_silk_90.png",
+      "source_sha": "ba2c0d93221d7f666d981d7f7c0b1e694e0964d00d209c0a4e8ef1e9b6108540",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_90.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_90.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_90.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_90.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 29511,
+      "doi_bytes": 54046,
+      "tld_bytes": 66064,
+      "qoi_bytes": 54044,
+      "png_bytes": 29511,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_silk_95.png",
+      "source_sha": "e97e8280a7fdd26faa510c93472315a3f7dcb065efe90e72d45153966bcb2d74",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_95.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_95.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_95.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_silk_95.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 29528,
+      "doi_bytes": 54372,
+      "tld_bytes": 66064,
+      "qoi_bytes": 54370,
+      "png_bytes": 29528,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 66064,
+        "ratio": 1.008056640625,
+        "unique_tiles": 256
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_starfield_60.png",
+      "source_sha": "9a8ec51196d3b7536399b4823848929044c26f5e6f3c8e1fb576bf9a07ed2e27",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_60.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_60.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_60.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_60.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 11330,
+      "doi_bytes": 17729,
+      "tld_bytes": 77160,
+      "qoi_bytes": 16575,
+      "png_bytes": 11330,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77160,
+        "ratio": 1.0046875,
+        "unique_tiles": 299
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_starfield_65.png",
+      "source_sha": "f8cfeba1d3be1eb4ed5d5d99c69901ea914d7920c0138f1aa7794d26def1792f",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_65.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_65.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_65.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_65.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 11242,
+      "doi_bytes": 16788,
+      "tld_bytes": 77416,
+      "qoi_bytes": 16058,
+      "png_bytes": 11242,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77416,
+        "ratio": 1.0080208333333334,
+        "unique_tiles": 300
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_starfield_88.png",
+      "source_sha": "ca4311ab27f3a1c82edbc92e3dff7f760883258ce693d2b642c6e4264216f805",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_88.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_88.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_88.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_88.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 10508,
+      "doi_bytes": 15697,
+      "tld_bytes": 77416,
+      "qoi_bytes": 14982,
+      "png_bytes": 10508,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77416,
+        "ratio": 1.0080208333333334,
+        "unique_tiles": 300
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_starfield_93.png",
+      "source_sha": "cd94d003d7eee047aaf8deee1f3a4240ce57fbf744734ae1132547c51fb27374",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_93.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_93.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_93.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_starfield_93.png",
+      "w": 160,
+      "h": 120,
+      "src_bytes": 10923,
+      "doi_bytes": 16868,
+      "tld_bytes": 77416,
+      "qoi_bytes": 15948,
+      "png_bytes": 10923,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 76800,
+        "tld_bytes": 77416,
+        "ratio": 1.0080208333333334,
+        "unique_tiles": 300
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_ulam_102.png",
+      "source_sha": "77c5ab3ce41dbf034ec6827275737c03b3374547fd66d6f0f4b4c3e421a943d5",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_102.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_102.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_102.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_102.png",
+      "w": 129,
+      "h": 129,
+      "src_bytes": 3162,
+      "doi_bytes": 5878,
+      "tld_bytes": 69970,
+      "qoi_bytes": 4855,
+      "png_bytes": 3162,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 66564,
+        "tld_bytes": 69970,
+        "ratio": 1.051168799951926,
+        "unique_tiles": 271
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_ulam_72.png",
+      "source_sha": "aca884186faf745c2178a1f33a668cb8d3619b255c312b1ce8ea81fced72ad1d",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_72.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_72.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_72.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_72.png",
+      "w": 129,
+      "h": 129,
+      "src_bytes": 3378,
+      "doi_bytes": 6420,
+      "tld_bytes": 70226,
+      "qoi_bytes": 5397,
+      "png_bytes": 3378,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 66564,
+        "tld_bytes": 70226,
+        "ratio": 1.0550147226729163,
+        "unique_tiles": 272
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_ulam_83.png",
+      "source_sha": "d8e37134bc7365d447990918264bc42e4a4d6955448a325f96cb9c4466d2be51",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_83.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_83.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_83.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_ulam_83.png",
+      "w": 129,
+      "h": 129,
+      "src_bytes": 3203,
+      "doi_bytes": 5875,
+      "tld_bytes": 69714,
+      "qoi_bytes": 4852,
+      "png_bytes": 3203,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 66564,
+        "tld_bytes": 69714,
+        "ratio": 1.0473228772309355,
+        "unique_tiles": 270
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_voronoi_52.png",
+      "source_sha": "ef240198c96f3a63c2429c442077f8a664bab2bda07c10b3284dec2db4fa0d30",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_52.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_52.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_52.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_52.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1106,
+      "doi_bytes": 2136,
+      "tld_bytes": 20752,
+      "qoi_bytes": 1751,
+      "png_bytes": 1106,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 20752,
+        "ratio": 0.316650390625,
+        "unique_tiles": 79
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_voronoi_58.png",
+      "source_sha": "b96e9bd81cb0b19f92bbe972acedbb74261a5790e325c4ccb3f8da48dff1f3ab",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_58.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_58.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_58.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_58.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1343,
+      "doi_bytes": 2127,
+      "tld_bytes": 19728,
+      "qoi_bytes": 1577,
+      "png_bytes": 1343,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 19728,
+        "ratio": 0.301025390625,
+        "unique_tiles": 75
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_voronoi_75.png",
+      "source_sha": "5d3c3348de5bbf76f994f3139ff30ba844813d2cf7319793e8b4b04216ce98e6",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_75.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_75.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_75.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_75.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1155,
+      "doi_bytes": 2038,
+      "tld_bytes": 19984,
+      "qoi_bytes": 1034,
+      "png_bytes": 1155,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 19984,
+        "ratio": 0.304931640625,
+        "unique_tiles": 76
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "better"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_voronoi_84.png",
+      "source_sha": "ac873b509325dd7f8842d641244f8120ffabcf145bf97368bd035d5701f87255",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_84.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_84.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_84.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_84.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1105,
+      "doi_bytes": 2023,
+      "tld_bytes": 19984,
+      "qoi_bytes": 1264,
+      "png_bytes": 1105,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 19984,
+        "ratio": 0.304931640625,
+        "unique_tiles": 76
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    },
+    {
+      "kind": "still",
+      "source": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\assets\\bases\\pa_voronoi_99.png",
+      "source_sha": "02492efb9b4e13cf116b9a294a91bc206acfc658567c3b68c68dae921431229c",
+      "house": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_99.doi",
+      "tld": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_99.tld",
+      "qoi": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_99.qoi",
+      "twin": "C:\\Users\\exede\\AppData\\Local\\Temp\\cattier_need_v432\\live\\polyasset\\stills\\pa_voronoi_99.png",
+      "w": 128,
+      "h": 128,
+      "src_bytes": 1133,
+      "doi_bytes": 2041,
+      "tld_bytes": 18960,
+      "qoi_bytes": 1280,
+      "png_bytes": 1133,
+      "tld_stats": {
+        "tile": 8,
+        "raw_rgba": 65536,
+        "tld_bytes": 18960,
+        "ratio": 0.289306640625,
+        "unique_tiles": 72
+      },
+      "why": "need",
+      "verdicts": {
+        "doi": "skipped",
+        "tld": "skipped",
+        "qoi": "skipped"
+      }
+    }
+  ],
+  "errors": [],
+  "packed": false
+}

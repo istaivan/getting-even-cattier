@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Star Shooter Deluxe IV</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000;
+        }
+        #game-container {
+            width: 100%;
+            height: 100%;
+            max-width: 1000px; /* Adjust to your game’s width */
+            max-height: 1200px; /* Adjust to your game’s height */
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <iframe src="https://rosebud.ai/p/8b09818c-49e8-482c-9925-723b944e9f60" frameborder="0" allowfullscreen="true" allow="autoplay; fullscreen *; geolocation; microphone; camera; midi; monetization; xr-spatial-tracking; gamepad; gyroscope; accelerometer; xr; cross-origin-isolated" sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-pointer-lock allow-top-navigation"></iframe>
+    </div>
+    <script>
+        function resizeGame() {
+            var container = document.getElementById('game-container');
+            var aspectRatio = 1000 / 1200; /* Adjust to your game’s aspect ratio */
+            var windowRatio = window.innerWidth / window.innerHeight;
+            var width, height;
+            if (windowRatio > aspectRatio) {
+                height = Math.min(window.innerHeight, 1200);
+                width = height * aspectRatio;
+            } else {
+                width = Math.min(window.innerWidth, 1000);
+                height = width / aspectRatio;
+            }
+            container.style.width = width + 'px';
+            container.style.height = height + 'px';
+        }
+        window.addEventListener('resize', resizeGame);
+        window.addEventListener('orientationchange', resizeGame);
+        document.addEventListener('DOMContentLoaded', resizeGame);
+    </script>
+</body>
+</html>

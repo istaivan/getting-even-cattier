@@ -1,0 +1,14 @@
+"appbuild"
+{
+	"appid" "0"
+	"desc" "Getting Even Cattier! v4.32 - fill appid before steamcmd (never 480)"
+	"buildoutput" "..\steam\output\"
+	"contentroot" "..\dist-desktop\win-unpacked\"
+	"setlive" ""
+	"preview" "0"
+	"local"	""
+	"depots"
+	{
+		"0" "depot_build.vdf"
+	}
+}

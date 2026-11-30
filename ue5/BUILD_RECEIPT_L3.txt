@@ -1,0 +1,7 @@
+﻿L3
+module=CatBlasterII
+dll=D:\DPS Phaser Projects\Rosebud Cat Blaster II 2025-11-02\ue5\Binaries\Win64\UnrealEditor-CatBlasterII.dll
+built=2026-07-22 09:58:46Z
+engine=C:\Program Files\Epic Games\UE_5.8
+config=Development
+platform=Win64

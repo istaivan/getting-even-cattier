@@ -1,0 +1,21 @@
+[package]
+name = "cattier-callsigns"
+version = "3.94.0"
+edition = "2021"
+description = "Dog Star ace callsigns for Getting Even Cattier! (polyitch Rust graft)"
+license = "UNLICENSED"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+path = "rust/src/lib.rs"
+
+[dependencies]
+wasm-bindgen = "=0.2.127"
+
+[profile.wasm-release]
+inherits = "release"
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
